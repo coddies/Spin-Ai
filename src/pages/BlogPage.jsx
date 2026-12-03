@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'random-name-picker-giveaway',
+    title: 'Random Name Picker for Giveaways: Pick a Winner Fairly in Seconds',
+    excerpt: 'Use a random name picker for giveaways to pick a winner fairly in seconds. Step-by-step giveaway guide, fairness tips, and mistakes to avoid. Free, no signup.',
+    readTime: '8 min read',
+    date: 'December 2026',
+    category: 'Giveaways',
+    emoji: '🎁',
+    categoryColor: 'bg-pink-100 text-pink-700',
+  },
+  {
     slug: 'spin-wheel-for-classroom',
     title: 'Spin Wheel for Classroom: Pick Students, Teams and Winners Fairly',
     excerpt: 'Use a spin wheel for classroom picks: a random student picker that chooses who answers, forms teams, and picks winners fairly. Free, no signup.',
