@@ -358,7 +358,7 @@ function App() {
             {/* Center: Nav Links */}
             <nav className="flex-1 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 sm:gap-8">
               {[
-                { label: 'About', type: 'about', modal: true },
+                { label: 'About', href: '/about', modal: false },
                 { label: 'Blog', href: '/blog', modal: false },
                 { label: 'FAQ', href: '/faq', modal: false },
                 { label: 'Privacy Policy', href: '/privacy-policy', modal: false },
