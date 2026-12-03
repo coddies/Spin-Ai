@@ -13,6 +13,8 @@ import BlogPost2 from './pages/blog/BlogPost2.jsx'
 import BlogPost3 from './pages/blog/BlogPost3.jsx'
 import BlogPost4 from './pages/blog/BlogPost4.jsx'
 import BlogPost5 from './pages/blog/BlogPost5.jsx'
+import BlogPost6 from './pages/blog/BlogPost6.jsx'
+import AboutPage from './pages/AboutPage.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -29,6 +31,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/blog/generative-ai-vs-traditional-ai" element={<BlogPost3 />} />
         <Route path="/blog/building-ai-apps-with-fastapi" element={<BlogPost4 />} />
         <Route path="/blog/ai-video-generation-case-study" element={<BlogPost5 />} />
+        <Route path="/blog/spin-wheel-for-classroom" element={<BlogPost6 />} />
+        <Route path="/about" element={<AboutPage />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>,
