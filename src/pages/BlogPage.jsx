@@ -107,7 +107,7 @@ const BlogPage = () => {
           </div>
         </div>
         <p className="text-gray-500 text-sm mb-10">
-          {posts.length} articles · Updated August 2026
+          {posts.length} articles · Updated December 2026
         </p>
 
         {/* Grid */}
