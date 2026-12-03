@@ -1,6 +1,7 @@
 import React from 'react';
 import { Zap, Target, Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 /**
  * Header component with logo, tagline, and daily limit badges
@@ -25,6 +26,14 @@ const Header = ({ aiUsed, aiLeft }) => {
               </p>
             </div>
           </div>
+
+          {/* Top nav - Desktop */}
+          <nav className="hidden md:flex items-center gap-5">
+            <Link to="/blog" className="text-sm font-semibold text-gray-700 hover:text-violet-600 transition-colors">Blog</Link>
+            <Link to="/faq" className="text-sm font-semibold text-gray-700 hover:text-violet-600 transition-colors">FAQ</Link>
+            <Link to="/about" className="text-sm font-semibold text-gray-700 hover:text-violet-600 transition-colors">About</Link>
+            <Link to="/contact" className="text-sm font-semibold text-gray-700 hover:text-violet-600 transition-colors">Contact</Link>
+          </nav>
 
           {/* AI Usage Badges - Desktop */}
           <div className="hidden md:flex items-center gap-4">
@@ -72,6 +81,15 @@ const Header = ({ aiUsed, aiLeft }) => {
               <a href="#history" className="text-sm font-medium text-gray-700 hover:text-orange-600 py-2 px-2 rounded-lg hover:bg-orange-50 transition-colors" onClick={() => setMobileOpen(false)}>
                 📜 History
               </a>
+              <Link to="/blog" className="text-sm font-medium text-gray-700 hover:text-violet-600 py-2 px-2 rounded-lg hover:bg-violet-50 transition-colors" onClick={() => setMobileOpen(false)}>
+                📝 Blog
+              </Link>
+              <Link to="/faq" className="text-sm font-medium text-gray-700 hover:text-violet-600 py-2 px-2 rounded-lg hover:bg-violet-50 transition-colors" onClick={() => setMobileOpen(false)}>
+                ❓ FAQ
+              </Link>
+              <Link to="/about" className="text-sm font-medium text-gray-700 hover:text-violet-600 py-2 px-2 rounded-lg hover:bg-violet-50 transition-colors" onClick={() => setMobileOpen(false)}>
+                ℹ️ About
+              </Link>
             </nav>
           </div>
         )}
