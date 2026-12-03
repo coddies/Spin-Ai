@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'spin-wheel-for-classroom',
+    title: 'Spin Wheel for Classroom: Pick Students, Teams and Winners Fairly',
+    excerpt: 'Use a spin wheel for classroom picks: a random student picker that chooses who answers, forms teams, and picks winners fairly. Free, no signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'For Teachers',
+    emoji: '🎓',
+    categoryColor: 'bg-violet-100 text-violet-700',
+  },
+  {
     slug: 'how-to-build-ai-wheel-spinner',
     title: 'How to Build an AI-Powered Wheel Spinner App (Complete 2026 Guide)',
     excerpt: 'Learn how to build a stunning AI-powered spinning wheel from scratch using React, Vite, and the Groq API. Complete code examples included.',
