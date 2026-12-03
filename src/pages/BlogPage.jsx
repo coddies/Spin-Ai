@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'what-to-eat-dinner-wheel',
+    title: 'What to Eat Tonight? Spin the Dinner Wheel — 60+ Dinner Ideas',
+    excerpt: 'What to eat tonight? Use a dinner wheel to decide in 10 seconds. 60+ dinner ideas, a 7-day dinner plan, and a free random dinner picker. No signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'Dinner Ideas',
+    emoji: '🍽️',
+    categoryColor: 'bg-violet-100 text-violet-700',
+  },
+  {
     slug: 'random-name-picker-giveaway',
     title: 'Random Name Picker for Giveaways: Pick a Winner Fairly in Seconds',
     excerpt: 'Use a random name picker for giveaways to pick a winner fairly in seconds. Step-by-step giveaway guide, fairness tips, and mistakes to avoid. Free, no signup.',
