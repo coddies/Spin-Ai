@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'random-team-generator',
+    title: 'Random Team Generator: 100+ Team Names + Fair Teams in Seconds',
+    excerpt: 'Need fair teams fast? Use a random team generator to split names in seconds. 100+ team names for classroom, sports and work, 4 fair split methods, and team-size charts. Free, no signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'Team Tools',
+    emoji: '👥',
+    categoryColor: 'bg-blue-100 text-blue-700',
+  },
+  {
     slug: 'yes-or-no-wheel',
     title: 'Yes or No Wheel: Decide in Seconds — 50+ Questions to Spin',
     excerpt: 'Stuck on a yes or no question? Use a yes or no wheel to decide in seconds. 50+ ready questions, 7 rules to follow the result, and weighted wheel setups. Free, no signup.',
