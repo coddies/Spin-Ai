@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'yes-or-no-wheel',
+    title: 'Yes or No Wheel: Decide in Seconds — 50+ Questions to Spin',
+    excerpt: 'Stuck on a yes or no question? Use a yes or no wheel to decide in seconds. 50+ ready questions, 7 rules to follow the result, and weighted wheel setups. Free, no signup.',
+    readTime: '8 min read',
+    date: 'December 2026',
+    category: 'Decision Tools',
+    emoji: '✅',
+    categoryColor: 'bg-green-100 text-green-700',
+  },
+  {
     slug: 'what-to-eat-dinner-wheel',
     title: 'What to Eat Tonight? Spin the Dinner Wheel — 60+ Dinner Ideas',
     excerpt: 'What to eat tonight? Use a dinner wheel to decide in 10 seconds. 60+ dinner ideas, a 7-day dinner plan, and a free random dinner picker. No signup.',
