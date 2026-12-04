@@ -9,6 +9,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react
 
 const posts = [
   {
+    slug: 'truth-or-dare-wheel',
+    title: 'Truth or Dare Wheel: 100+ Truth Questions and Dares to Spin',
+    excerpt: 'Spin a truth or dare wheel for your next party or game night. 100+ truth or dare questions and dare ideas for friends, kids, and couples — plus rules to keep it fun and safe. Free, no signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'Party Games',
+    emoji: '🎉',
+    categoryColor: 'bg-pink-100 text-pink-700',
+  },
+  {
     slug: 'random-team-generator',
     title: 'Random Team Generator: 100+ Team Names + Fair Teams in Seconds',
     excerpt: 'Need fair teams fast? Use a random team generator to split names in seconds. 100+ team names for classroom, sports and work, 4 fair split methods, and team-size charts. Free, no signup.',
