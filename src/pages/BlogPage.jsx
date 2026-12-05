@@ -1,10 +1,11 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight } from 'lucide-react';
+import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkles } from 'lucide-react';
 
 /**
  * Blog Index Page — /blog
- * Lists all blog posts in a card grid
+ * Practical spin-wheel guides: classroom, giveaways, dinner,
+ * decisions, teams and parties. Featured post + category filters.
  */
 
 const posts = [
@@ -70,13 +71,27 @@ const posts = [
   },
 ];
 
+// Category filters, in the order the posts appear
+const categories = ['All', ...Array.from(new Set(posts.map((p) => p.category)))];
+
 const BlogPage = () => {
+  const [activeCategory, setActiveCategory] = useState('All');
+
   useEffect(() => {
     document.title = 'Blog - SpinWheel AI | AI Tutorials, Guides & Development Tips';
     let meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', 'Read the SpinWheel AI blog for tutorials on building AI apps, guides for beginners, generative AI explainers, and developer case studies.');
     window.scrollTo(0, 0);
   }, []);
+
+  const filtered = activeCategory === 'All'
+    ? posts
+    : posts.filter((p) => p.category === activeCategory);
+  const featured = filtered[0];
+  const rest = filtered.slice(1);
+
+  const countFor = (cat) =>
+    cat === 'All' ? posts.length : posts.filter((p) => p.category === cat).length;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-violet-50 via-white to-pink-50 font-poppins">
@@ -97,52 +112,143 @@ const BlogPage = () => {
 
       <main className="max-w-5xl mx-auto px-4 py-12">
         {/* Header */}
-        <div className="flex items-center gap-4 mb-3">
-          <div className="p-3 bg-violet-100 rounded-2xl">
-            <BookOpen className="text-violet-600" size={32} />
+        <div className="text-center mb-10">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-bold mb-4">
+            <BookOpen size={14} />
+            Practical guides — free to read
           </div>
-          <div>
-            <h1 className="text-3xl font-black text-gray-900">Blog & Resources</h1>
-            <p className="text-gray-500 text-sm mt-1">AI tutorials, development guides, and product stories</p>
-          </div>
+          <h1 className="text-4xl sm:text-5xl font-black text-gray-900 mb-4">
+            SpinWheel AI <span className="bg-gradient-to-r from-violet-600 to-pink-500 bg-clip-text text-transparent">Blog</span>
+          </h1>
+          <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
+            Practical guides for using a spin wheel in real life — pick students fairly in the
+            classroom, draw giveaway winners, decide dinner, make yes-or-no decisions, split
+            fair teams, and run party games.
+          </p>
+          <p className="text-gray-400 text-sm mt-4">
+            {posts.length} guides · Updated December 2026
+          </p>
         </div>
-        <p className="text-gray-500 text-sm mb-10">
-          {posts.length} articles · Updated December 2026
-        </p>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {posts.map((post) => (
-            <Link
-              key={post.slug}
-              to={`/blog/${post.slug}`}
-              className="group bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md hover:border-violet-200 transition-all overflow-hidden flex flex-col"
-            >
-              {/* Card Header Color Band */}
-              <div className="h-2 bg-gradient-to-r from-violet-500 to-pink-500" />
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center justify-between mb-3">
-                  <span className={`text-xs font-bold px-2.5 py-1 rounded-full ${post.categoryColor}`}>
-                    {post.category}
+        {/* Featured post */}
+        {featured && (
+          <Link
+            to={`/blog/${featured.slug}`}
+            className="group block bg-white rounded-3xl border border-violet-100 shadow-md hover:shadow-lg hover:border-violet-300 transition-all overflow-hidden mb-10"
+          >
+            <div className="h-2 bg-gradient-to-r from-violet-500 via-pink-500 to-orange-400" />
+            <div className="p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start">
+              <div className="text-6xl sm:text-7xl leading-none shrink-0">{featured.emoji}</div>
+              <div className="flex-1 min-w-0">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-full bg-violet-100 text-violet-700">
+                    <Sparkles size={12} /> Featured guide
                   </span>
-                  <span className="text-2xl">{post.emoji}</span>
+                  <span className={`text-xs font-bold px-2.5 py-1 rounded-full ${featured.categoryColor}`}>
+                    {featured.category}
+                  </span>
                 </div>
-                <h2 className="text-base font-bold text-gray-900 mb-2 group-hover:text-violet-700 transition-colors leading-snug">
-                  {post.title}
+                <h2 className="text-xl sm:text-2xl font-black text-gray-900 mb-2 group-hover:text-violet-700 transition-colors leading-snug">
+                  {featured.title}
                 </h2>
-                <p className="text-sm text-gray-500 flex-1 leading-relaxed mb-4">{post.excerpt}</p>
-                <div className="flex items-center justify-between text-xs text-gray-400 pt-4 border-t border-gray-100">
-                  <div className="flex items-center gap-3">
-                    <span className="flex items-center gap-1"><Clock size={12} />{post.readTime}</span>
-                    <span className="flex items-center gap-1"><Calendar size={12} />{post.date}</span>
-                  </div>
-                  <span className="text-violet-600 font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
-                    Read <ChevronRight size={14} />
+                <p className="text-sm text-gray-500 leading-relaxed mb-4">{featured.excerpt}</p>
+                <div className="flex flex-wrap items-center gap-4 text-xs text-gray-400">
+                  <span className="flex items-center gap-1"><Clock size={12} />{featured.readTime}</span>
+                  <span className="flex items-center gap-1"><Calendar size={12} />{featured.date}</span>
+                  <span className="text-violet-600 font-bold flex items-center gap-1 group-hover:gap-2 transition-all">
+                    Read guide <ArrowRight size={14} />
                   </span>
                 </div>
               </div>
-            </Link>
+            </div>
+          </Link>
+        )}
+
+        {/* Category filters */}
+        <div className="flex flex-wrap gap-2 mb-8">
+          {categories.map((cat) => (
+            <button
+              key={cat}
+              onClick={() => setActiveCategory(cat)}
+              className={
+                activeCategory === cat
+                  ? 'px-4 py-2 rounded-full text-sm font-bold bg-violet-600 text-white shadow-sm transition-colors'
+                  : 'px-4 py-2 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-violet-300 hover:text-violet-700 transition-colors'
+              }
+            >
+              {cat} <span className={activeCategory === cat ? 'text-violet-200' : 'text-gray-400'}>({countFor(cat)})</span>
+            </button>
           ))}
+        </div>
+
+        {/* Result count */}
+        <p className="text-sm text-gray-400 mb-6">
+          Showing {filtered.length} {filtered.length === 1 ? 'guide' : 'guides'}
+          {activeCategory !== 'All' && ` in ${activeCategory}`}
+        </p>
+
+        {/* Grid — remaining posts */}
+        {rest.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {rest.map((post) => (
+              <Link
+                key={post.slug}
+                to={`/blog/${post.slug}`}
+                className="group bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md hover:border-violet-200 transition-all overflow-hidden flex flex-col"
+              >
+                {/* Card Header Color Band */}
+                <div className="h-2 bg-gradient-to-r from-violet-500 to-pink-500" />
+                <div className="p-6 flex flex-col flex-1">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className={`text-xs font-bold px-2.5 py-1 rounded-full ${post.categoryColor}`}>
+                      {post.category}
+                    </span>
+                    <span className="text-2xl">{post.emoji}</span>
+                  </div>
+                  <h2 className="text-base font-bold text-gray-900 mb-2 group-hover:text-violet-700 transition-colors leading-snug">
+                    {post.title}
+                  </h2>
+                  <p className="text-sm text-gray-500 flex-1 leading-relaxed mb-4">{post.excerpt}</p>
+                  <div className="flex items-center justify-between text-xs text-gray-400 pt-4 border-t border-gray-100">
+                    <div className="flex items-center gap-3">
+                      <span className="flex items-center gap-1"><Clock size={12} />{post.readTime}</span>
+                      <span className="flex items-center gap-1"><Calendar size={12} />{post.date}</span>
+                    </div>
+                    <span className="text-violet-600 font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                      Read guide <ChevronRight size={14} />
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        ) : (
+          <p className="text-sm text-gray-500 bg-white rounded-3xl border border-gray-100 p-6 text-center">
+            Only one guide in this category — it is shown above as the featured guide.
+          </p>
+        )}
+
+        {/* Bottom CTA */}
+        <div className="mt-12 bg-gradient-to-r from-violet-600 to-pink-500 rounded-3xl p-8 text-center text-white shadow-md">
+          <h2 className="text-2xl font-black mb-2">Try the free wheel</h2>
+          <p className="text-violet-100 text-sm mb-6 max-w-xl mx-auto">
+            Done reading? Put the guide into practice — type any topic and let the AI fill
+            your wheel in seconds. No signup, free forever.
+          </p>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link
+              to="/"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-violet-700 font-bold text-sm hover:bg-violet-50 transition-colors"
+            >
+              🎡 Spin the Wheel — Free
+            </Link>
+            <Link
+              to="/faq"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/15 text-white font-bold text-sm border border-white/40 hover:bg-white/25 transition-colors"
+            >
+              Read the FAQ
+            </Link>
+          </div>
         </div>
       </main>
 
