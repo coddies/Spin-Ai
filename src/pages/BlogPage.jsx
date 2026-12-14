@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-number-picker',
+    title: 'Random Number Picker: Spin a Number Wheel (1-10, 1-100, and More)',
+    excerpt: 'Use a random number picker wheel to pick a number from 1-10, 1-100 or any range. Copy-paste number lists, raffle and classroom tips, and a free number wheel. No signup.',
+    readTime: '8 min read',
+    date: 'December 2026',
+    category: 'Number Tools',
+    emoji: '🔢',
+    categoryColor: 'bg-blue-100 text-blue-700',
+  },
+  {
     slug: 'truth-or-dare-wheel',
     title: 'Truth or Dare Wheel: 100+ Truth Questions and Dares to Spin',
     excerpt: 'Spin a truth or dare wheel for your next party or game night. 100+ truth or dare questions and dare ideas for friends, kids, and couples — plus rules to keep it fun and safe. Free, no signup.',
@@ -78,9 +88,9 @@ const BlogPage = () => {
   const [activeCategory, setActiveCategory] = useState('All');
 
   useEffect(() => {
-    document.title = 'Blog - SpinWheel AI | AI Tutorials, Guides & Development Tips';
+    document.title = 'SpinWheel AI Blog | Classroom, Giveaway, Dinner, Team & Party Guides';
     let meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute('content', 'Read the SpinWheel AI blog for tutorials on building AI apps, guides for beginners, generative AI explainers, and developer case studies.');
+    if (meta) meta.setAttribute('content', 'Practical spin wheel guides people actually search for: classroom name picker, giveaway winner picker, dinner wheel, yes or no wheel, random team generator, truth or dare and number picker. Free, no signup.');
     window.scrollTo(0, 0);
   }, []);
 
