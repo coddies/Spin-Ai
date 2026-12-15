@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'prize-wheel',
+    title: 'Prize Wheel: Create a Spin to Win Wheel (Prize Ideas and Free Lists)',
+    excerpt: 'Create a free prize wheel online in minutes. Copy-paste prize lists for classrooms, events, parties and shops, spin to win ideas, and fair rules. No signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'Events and Prizes',
+    emoji: '🏆',
+    categoryColor: 'bg-amber-100 text-amber-700',
+  },
+  {
     slug: 'random-number-picker',
     title: 'Random Number Picker: Spin a Number Wheel (1-10, 1-100, and More)',
     excerpt: 'Use a random number picker wheel to pick a number from 1-10, 1-100 or any range. Copy-paste number lists, raffle and classroom tips, and a free number wheel. No signup.',
