@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'chore-wheel',
+    title: 'Chore Wheel: Spin to Assign Household Chores Fairly (Kids, Roommates and Families)',
+    excerpt: 'Use a free chore wheel to assign household chores fairly. Copy-paste chore lists for kids, teens, roommates and families, plus rules that stop arguments. No signup.',
+    readTime: '9 min read',
+    date: 'December 2026',
+    category: 'Family and Home',
+    emoji: '🧹',
+    categoryColor: 'bg-green-100 text-green-700',
+  },
+  {
     slug: 'prize-wheel',
     title: 'Prize Wheel: Create a Spin to Win Wheel (Prize Ideas and Free Lists)',
     excerpt: 'Create a free prize wheel online in minutes. Copy-paste prize lists for classrooms, events, parties and shops, spin to win ideas, and fair rules. No signup.',
