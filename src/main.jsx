@@ -16,6 +16,7 @@ import BlogPost10 from './pages/blog/BlogPost10.jsx'
 import BlogPost11 from './pages/blog/BlogPost11.jsx'
 import BlogPost12 from './pages/blog/BlogPost12.jsx'
 import BlogPost13 from './pages/blog/BlogPost13.jsx'
+import BlogPost14 from './pages/blog/BlogPost14.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -36,6 +37,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/blog/truth-or-dare-wheel" element={<BlogPost11 />} />
         <Route path="/blog/random-number-picker" element={<BlogPost12 />} />
         <Route path="/blog/prize-wheel" element={<BlogPost13 />} />
+        <Route path="/blog/chore-wheel" element={<BlogPost14 />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
     </BrowserRouter>
