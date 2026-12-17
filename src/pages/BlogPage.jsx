@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'movie-picker-wheel',
+    title: 'Movie Picker Wheel: What Movie Should I Watch Tonight? Spin to Decide',
+    excerpt: 'Cannot decide what movie to watch tonight? Use a free movie picker wheel with copy-paste lists for family night, date night, comedy, horror and classics. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Movie Night',
+    emoji: '🎬',
+    categoryColor: 'bg-indigo-100 text-indigo-700',
+  },
+  {
     slug: 'chore-wheel',
     title: 'Chore Wheel: Spin to Assign Household Chores Fairly (Kids, Roommates and Families)',
     excerpt: 'Use a free chore wheel to assign household chores fairly. Copy-paste chore lists for kids, teens, roommates and families, plus rules that stop arguments. No signup.',
