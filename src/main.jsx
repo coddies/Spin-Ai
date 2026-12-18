@@ -18,6 +18,7 @@ import BlogPost12 from './pages/blog/BlogPost12.jsx'
 import BlogPost13 from './pages/blog/BlogPost13.jsx'
 import BlogPost14 from './pages/blog/BlogPost14.jsx'
 import BlogPost15 from './pages/blog/BlogPost15.jsx'
+import BlogPost16 from './pages/blog/BlogPost16.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -40,6 +41,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/blog/prize-wheel" element={<BlogPost13 />} />
         <Route path="/blog/chore-wheel" element={<BlogPost14 />} />
         <Route path="/blog/movie-picker-wheel" element={<BlogPost15 />} />
+        <Route path="/blog/secret-santa-name-picker" element={<BlogPost16 />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
     </BrowserRouter>
