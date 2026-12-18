@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'secret-santa-name-picker',
+    title: 'Secret Santa Name Picker: Draw Names Fairly With a Spin Wheel',
+    excerpt: 'Draw Secret Santa names fairly with a free spin wheel. Copy-paste rules, budget guide, gift ideas, couple exclusions and remote team tips. No signup.',
+    readTime: '13 min read',
+    date: 'December 2026',
+    category: 'Gift Exchange',
+    emoji: '🎅',
+    categoryColor: 'bg-red-100 text-red-700',
+  },
+  {
     slug: 'movie-picker-wheel',
     title: 'Movie Picker Wheel: What Movie Should I Watch Tonight? Spin to Decide',
     excerpt: 'Cannot decide what movie to watch tonight? Use a free movie picker wheel with copy-paste lists for family night, date night, comedy, horror and classics. No signup.',
