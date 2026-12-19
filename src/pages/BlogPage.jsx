@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'wheel-of-names',
+    title: 'Wheel of Names: Free Random Name Picker Wheel (Pick a Name Fairly)',
+    excerpt: 'Use a free wheel of names to pick a random name fairly for class, giveaways, teams and games. Copy-paste lists, no-repeat rules and fairness tips. No signup.',
+    readTime: '12 min read',
+    date: 'December 2026',
+    category: 'Name Picker',
+    emoji: '🎡',
+    categoryColor: 'bg-violet-100 text-violet-700',
+  },
+  {
     slug: 'secret-santa-name-picker',
     title: 'Secret Santa Name Picker: Draw Names Fairly With a Spin Wheel',
     excerpt: 'Draw Secret Santa names fairly with a free spin wheel. Copy-paste rules, budget guide, gift ideas, couple exclusions and remote team tips. No signup.',
