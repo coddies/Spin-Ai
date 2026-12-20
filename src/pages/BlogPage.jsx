@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'spin-the-bottle-alternatives',
+    title: 'Spin the Bottle Alternatives: 12 Fun Party Games to Play With a Wheel',
+    excerpt: 'Looking for spin the bottle alternatives? Try 12 fun, inclusive party games with a free spin wheel: truth or dare, would you rather, compliment spin and more.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Party Games',
+    emoji: '🍾',
+    categoryColor: 'bg-pink-100 text-pink-700',
+  },
+  {
     slug: 'wheel-of-names',
     title: 'Wheel of Names: Free Random Name Picker Wheel (Pick a Name Fairly)',
     excerpt: 'Use a free wheel of names to pick a random name fairly for class, giveaways, teams and games. Copy-paste lists, no-repeat rules and fairness tips. No signup.',
