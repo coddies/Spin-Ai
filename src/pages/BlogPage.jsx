@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'would-you-rather-wheel',
+    title: 'Would You Rather Wheel: 100+ Questions to Spin With Friends, Kids and Teams',
+    excerpt: 'Spin a free would you rather wheel with 100+ questions for friends, kids, couples, classrooms and work. Copy-paste lists, rules and game variations. No signup.',
+    readTime: '11 min read',
+    date: 'December 2026',
+    category: 'Party Games',
+    emoji: '🤔',
+    categoryColor: 'bg-pink-100 text-pink-700',
+  },
+  {
     slug: 'spin-the-bottle-alternatives',
     title: 'Spin the Bottle Alternatives: 12 Fun Party Games to Play With a Wheel',
     excerpt: 'Looking for spin the bottle alternatives? Try 12 fun, inclusive party games with a free spin wheel: truth or dare, would you rather, compliment spin and more.',
