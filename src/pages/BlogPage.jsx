@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'icebreaker-questions-wheel',
+    title: 'Icebreaker Questions Wheel: 80+ Questions for Work, Teams, Classrooms and Parties',
+    excerpt: 'Spin a free icebreaker questions wheel with 80+ questions for work meetings, remote teams, classrooms and parties. Copy-paste lists, rules and tips. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Team Tools',
+    emoji: '🧊',
+    categoryColor: 'bg-blue-100 text-blue-700',
+  },
+  {
     slug: 'would-you-rather-wheel',
     title: 'Would You Rather Wheel: 100+ Questions to Spin With Friends, Kids and Teams',
     excerpt: 'Spin a free would you rather wheel with 100+ questions for friends, kids, couples, classrooms and work. Copy-paste lists, rules and game variations. No signup.',
