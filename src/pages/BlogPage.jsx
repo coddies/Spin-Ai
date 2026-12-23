@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'decision-wheel',
+    title: 'Decision Wheel: A Random Decision Maker for When You Cannot Decide',
+    excerpt: 'Cannot decide? Use a free decision wheel and random decision maker with copy-paste lists for today, weekends, date night, work and family. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Decision Tools',
+    emoji: '🧭',
+    categoryColor: 'bg-green-100 text-green-700',
+  },
+  {
     slug: 'icebreaker-questions-wheel',
     title: 'Icebreaker Questions Wheel: 80+ Questions for Work, Teams, Classrooms and Parties',
     excerpt: 'Spin a free icebreaker questions wheel with 80+ questions for work meetings, remote teams, classrooms and parties. Copy-paste lists, rules and tips. No signup.',
