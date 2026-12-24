@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-letter-generator',
+    title: 'Random Letter Generator: Spin an Alphabet Wheel From A to Z',
+    excerpt: 'Spin a free random letter generator and alphabet wheel A to Z for Name Place Animal Thing, classroom phonics, word games and spelling. Copy-paste lists, no signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Classroom Tools',
+    emoji: '🔤',
+    categoryColor: 'bg-blue-100 text-blue-700',
+  },
+  {
     slug: 'decision-wheel',
     title: 'Decision Wheel: A Random Decision Maker for When You Cannot Decide',
     excerpt: 'Cannot decide? Use a free decision wheel and random decision maker with copy-paste lists for today, weekends, date night, work and family. No signup.',
