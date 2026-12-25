@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-word-generator',
+    title: 'Random Word Generator: Spin a Word Wheel for Writing, Class and Games',
+    excerpt: 'Spin a free random word generator wheel for writing prompts, vocabulary practice, Pictionary and charades. Copy-paste noun, verb and adjective lists, no signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Classroom Tools',
+    emoji: '📝',
+    categoryColor: 'bg-blue-100 text-blue-700',
+  },
+  {
     slug: 'random-letter-generator',
     title: 'Random Letter Generator: Spin an Alphabet Wheel From A to Z',
     excerpt: 'Spin a free random letter generator and alphabet wheel A to Z for Name Place Animal Thing, classroom phonics, word games and spelling. Copy-paste lists, no signup.',
