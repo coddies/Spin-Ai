@@ -26,6 +26,7 @@ import BlogPost20 from './pages/blog/BlogPost20.jsx'
 import BlogPost21 from './pages/blog/BlogPost21.jsx'
 import BlogPost22 from './pages/blog/BlogPost22.jsx'
 import BlogPost23 from './pages/blog/BlogPost23.jsx'
+import BlogPost24 from './pages/blog/BlogPost24.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -56,6 +57,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/blog/decision-wheel" element={<BlogPost21 />} />
         <Route path="/blog/random-letter-generator" element={<BlogPost22 />} />
         <Route path="/blog/random-word-generator" element={<BlogPost23 />} />
+        <Route path="/blog/random-color-generator" element={<BlogPost24 />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
     </BrowserRouter>
