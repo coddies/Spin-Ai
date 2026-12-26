@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-color-generator',
+    title: 'Random Color Generator: Spin a Color Wheel for Art, Class and Games',
+    excerpt: 'Spin a free random color generator wheel for art challenges, classroom color games, team colors and palettes. Copy-paste rainbow, basic and pastel lists, no signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Art and Classroom',
+    emoji: '🎨',
+    categoryColor: 'bg-pink-100 text-pink-700',
+  },
+  {
     slug: 'random-word-generator',
     title: 'Random Word Generator: Spin a Word Wheel for Writing, Class and Games',
     excerpt: 'Spin a free random word generator wheel for writing prompts, vocabulary practice, Pictionary and charades. Copy-paste noun, verb and adjective lists, no signup.',
