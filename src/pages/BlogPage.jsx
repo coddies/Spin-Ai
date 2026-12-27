@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'exercise-wheel',
+    title: 'Exercise Wheel: Spin a Random Workout at Home (No Equipment Lists)',
+    excerpt: 'Spin a free exercise wheel for a random workout at home. Copy-paste beginner, no-equipment, kids and desk-stretch lists, simple rules and safety tips. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Fitness and Home',
+    emoji: '💪',
+    categoryColor: 'bg-green-100 text-green-700',
+  },
+  {
     slug: 'random-color-generator',
     title: 'Random Color Generator: Spin a Color Wheel for Art, Class and Games',
     excerpt: 'Spin a free random color generator wheel for art challenges, classroom color games, team colors and palettes. Copy-paste rainbow, basic and pastel lists, no signup.',
