@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-animal-generator',
+    title: 'Random Animal Generator: Spin an Animal Wheel for Kids, Class and Games',
+    excerpt: 'Spin a free random animal generator wheel for kids, classrooms and games. Copy-paste farm, wild, ocean and bird lists for charades, drawing and animal facts. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Kids and Classroom',
+    emoji: '🦁',
+    categoryColor: 'bg-amber-100 text-amber-700',
+  },
+  {
     slug: 'exercise-wheel',
     title: 'Exercise Wheel: Spin a Random Workout at Home (No Equipment Lists)',
     excerpt: 'Spin a free exercise wheel for a random workout at home. Copy-paste beginner, no-equipment, kids and desk-stretch lists, simple rules and safety tips. No signup.',
