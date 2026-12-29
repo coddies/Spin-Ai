@@ -90,6 +90,27 @@ const SEOSection = () => {
       to: "/blog/truth-or-dare-wheel",
       linkText: "100+ truths & dares →",
     },
+    {
+      icon: <Users size={22} />,
+      title: "Wheel of Names",
+      desc: "Pick a random name fairly for class, giveaways, meetings and games — everyone watches the same spin.",
+      to: "/blog/wheel-of-names",
+      linkText: "Name picker guide →",
+    },
+    {
+      icon: <Gift size={22} />,
+      title: "Prize Wheel",
+      desc: "Create a spin to win prize wheel for events, classrooms, parties and shops in minutes.",
+      to: "/blog/prize-wheel",
+      linkText: "Prize ideas & lists →",
+    },
+    {
+      icon: <CheckCircle2 size={22} />,
+      title: "Random Number Picker",
+      desc: "Pick a number from 1-10, 1-100 or any range for raffles, games and classroom turns.",
+      to: "/blog/random-number-picker",
+      linkText: "Number lists →",
+    },
   ];
 
   return (
