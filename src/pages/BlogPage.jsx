@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-question-generator',
+    title: 'Random Question Generator: Spin a Question Wheel for Friends, Couples and Class',
+    excerpt: 'Spin a free random question generator wheel for friends, couples, classrooms and teams. Copy-paste fun, deep, kids and conversation questions. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Conversation Games',
+    emoji: '❓',
+    categoryColor: 'bg-violet-100 text-violet-700',
+  },
+  {
     slug: 'random-animal-generator',
     title: 'Random Animal Generator: Spin an Animal Wheel for Kids, Class and Games',
     excerpt: 'Spin a free random animal generator wheel for kids, classrooms and games. Copy-paste farm, wild, ocean and bird lists for charades, drawing and animal facts. No signup.',
