@@ -1,6 +1,6 @@
-import { StrictMode } from 'react'
+import { StrictMode, useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import './index.css'
 import App from './App.jsx'
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage.jsx'
@@ -32,9 +32,43 @@ import BlogPost26 from './pages/blog/BlogPost26.jsx'
 import BlogPost27 from './pages/blog/BlogPost27.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 
+// Keeps canonical, Open Graph and Twitter tags correct for the current
+// route. Without this every page keeps the homepage canonical from
+// index.html, so Google treats blog posts as duplicates of the homepage.
+const SeoMeta = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const url = `https://spinwheelai.online${pathname === '/' ? '/' : pathname}`;
+    const title = document.title;
+    const description =
+      document.querySelector('meta[name="description"]')?.getAttribute('content') || '';
+
+    const setTag = (selector, attribute, value) => {
+      const tag = document.querySelector(selector);
+      if (tag) tag.setAttribute(attribute, value);
+    };
+
+    setTag('link[rel="canonical"]', 'href', url);
+    setTag('meta[property="og:url"]', 'content', url);
+    setTag('meta[property="og:title"]', 'content', title);
+    setTag('meta[property="og:description"]', 'content', description);
+    setTag(
+      'meta[property="og:type"]',
+      'content',
+      pathname.startsWith('/blog/') ? 'article' : 'website',
+    );
+    setTag('meta[name="twitter:title"]', 'content', title);
+    setTag('meta[name="twitter:description"]', 'content', description);
+  }, [pathname]);
+
+  return null;
+};
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
+      <SeoMeta />
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
