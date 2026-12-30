@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-country-generator',
+    title: 'Random Country Generator: Spin a Country Wheel for Travel, Class and Games',
+    excerpt: 'Spin a free random country generator wheel to pick a country for travel dreams, geography class, quizzes and games. Copy-paste continent lists. No signup.',
+    readTime: '10 min read',
+    date: 'December 2026',
+    category: 'Geography Games',
+    emoji: '🌍',
+    categoryColor: 'bg-sky-100 text-sky-700',
+  },
+  {
     slug: 'random-question-generator',
     title: 'Random Question Generator: Spin a Question Wheel for Friends, Couples and Class',
     excerpt: 'Spin a free random question generator wheel for friends, couples, classrooms and teams. Copy-paste fun, deep, kids and conversation questions. No signup.',
