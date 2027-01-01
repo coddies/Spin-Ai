@@ -32,6 +32,7 @@ import BlogPost26 from './pages/blog/BlogPost26.jsx'
 import BlogPost27 from './pages/blog/BlogPost27.jsx'
 import BlogPost28 from './pages/blog/BlogPost28.jsx'
 import BlogPost29 from './pages/blog/BlogPost29.jsx'
+import BlogPost30 from './pages/blog/BlogPost30.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 
 // Keeps canonical, Open Graph and Twitter tags correct for the current
@@ -102,6 +103,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/blog/random-question-generator" element={<BlogPost27 />} />
         <Route path="/blog/random-country-generator" element={<BlogPost28 />} />
         <Route path="/blog/random-emoji-generator" element={<BlogPost29 />} />
+        <Route path="/blog/random-activity-generator" element={<BlogPost30 />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
     </BrowserRouter>
