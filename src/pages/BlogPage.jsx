@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-activity-generator',
+    title: 'Random Activity Generator: Spin a What To Do Wheel When You Are Bored',
+    excerpt: 'Spin a free random activity generator wheel when you are bored. Copy-paste at-home, outdoor, kids, couples and no-phone activity lists. No signup.',
+    readTime: '10 min read',
+    date: 'January 2027',
+    category: 'Boredom Busters',
+    emoji: '🎲',
+    categoryColor: 'bg-teal-100 text-teal-700',
+  },
+  {
     slug: 'random-emoji-generator',
     title: 'Random Emoji Generator: Spin an Emoji Wheel for Games, Stories and Chat',
     excerpt: 'Spin a free random emoji generator wheel for emoji games, story prompts, charades and chat challenges. Copy-paste face, animal, food and symbol lists. No signup.',
@@ -306,7 +316,7 @@ const BlogPage = () => {
             fair teams, and run party games.
           </p>
           <p className="text-gray-400 text-sm mt-4">
-            {posts.length} guides · Updated December 2026
+            {posts.length} guides · Updated January 2027
           </p>
         </div>
 
