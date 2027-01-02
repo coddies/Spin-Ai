@@ -10,6 +10,16 @@ import { ArrowLeft, BookOpen, Clock, Calendar, ChevronRight, ArrowRight, Sparkle
 
 const posts = [
   {
+    slug: 'random-name-generator',
+    title: 'Random Name Generator: Spin a Name Wheel for Baby, Character and Pet Names',
+    excerpt: 'Spin a free random name generator wheel for baby names, character names, usernames and pet names. Copy-paste boy, girl, fantasy and unisex lists. No signup.',
+    readTime: '10 min read',
+    date: 'January 2027',
+    category: 'Name Ideas',
+    emoji: '🏷️',
+    categoryColor: 'bg-indigo-100 text-indigo-700',
+  },
+  {
     slug: 'random-activity-generator',
     title: 'Random Activity Generator: Spin a What To Do Wheel When You Are Bored',
     excerpt: 'Spin a free random activity generator wheel when you are bored. Copy-paste at-home, outdoor, kids, couples and no-phone activity lists. No signup.',
